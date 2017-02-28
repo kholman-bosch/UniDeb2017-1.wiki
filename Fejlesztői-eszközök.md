@@ -1,8 +1,41 @@
-A feladat megoldásához Java nyelvet, annak is a 8-as verzióját kell használni, [Maven](https://maven.apache.org/guides/getting-started/index.html) projekt menedzsment eszközzel. (A kiinduló projekt ezeket már teljesíti). Egyaránt használható az [Oracle JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) vagy az [OpenJDK 8](http://openjdk.java.net/projects/jdk8/) is, operációs rendszer sincs megszabva.
+#Java fejlesző környezet 
+[Telepítsünk egy JDK-t](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java run-time and development libraries, executables, etc…):
 
-Az ajánlott és támogatott fejlesztői környezet az [IntelliJ IDEA](https://www.jetbrains.com/idea/#chooseYourEdition), ez tartalmaz mindent amire szükség lehet a félév során. A Community Edition ingyenes! 
+Töltsünk le egy fejlesztő környezetet, mi az [Eclipse](https://eclipse.org/downloads/packages/eclipse-ide-java-developers/neon2)-t ajánljuk:
 
-Nincs elvi akadálya a [NetBeans](https://netbeans.org/) vagy az [Eclipse](https://eclipse.org/downloads/) használatának sem.
-NetBeanshez ajánlott plugin(-ek): [Git toolbar](http://plugins.netbeans.org/plugin/51604/git-toolbar)
+Állítsuk be a gyorsbillentyűket, hogy kényelmesebb legyen kódolni!
 
-A fejlesztői környezetek rendelkeznek Git integrációval, de a parancssoron kívül grafikus kliensek is [léteznek](https://git-scm.com/downloads/guis), többek között a [GitHub saját asztali kliense](https://desktop.github.com/).
+Ctrl + Alt + B; Ctrl + Alt + G…
+
+#GitHub hozzáférés
+A repo itt található: https://github.com/kholman-bosch/UniDeb2017-1
+
+Regisztráljunk az email címünkkel!
+
+Küldjünk egy "committer" kérést az alábbiaknak megfelelően:
+
+`To: krisztian.holman@hu.bosch.com`
+
+`Subject: [UniDeb] Committer`
+
+`Content: <<your GitHub user name>>`
+#Git source control install
+Telepítsük a [Git](https://github.com/git-for-windows/git/releases/download/v2.11.0.windows.1/Git-2.11.0-64-bit.exe)-et a PC-nkre (portable verzió elérhető):
+
+Hozzunk létre egy könyvtárat a fájlrendszeren a reponak
+
+`git init`
+
+Proxy beállítások (opcionális)
+
+`git config --global http.proxy http://<<ProxyUserID>>:<<Pass>>@<<proxy>>:<<port>>`
+
+Távoli repo csatolása
+
+`git remote add unideb https://github.com/kholman-bosch/UniDeb2017-1`
+
+User ID elmentése a repo-hoz
+
+`git config --global user.name "Your Name"`
+
+#Import the project into Eclipse 
