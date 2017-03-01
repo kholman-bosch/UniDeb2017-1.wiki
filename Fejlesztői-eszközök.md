@@ -40,9 +40,11 @@ Húzzuk le a távoli repo-t:
 
 `git pull unideb master`
 
+![https://github.com/kholman-bosch/UniDeb2017-1/blob/master/UniDebAutomatedCar/img/LocalRepo.png](Git repo on filesystem)
 
 User ID elmentése a repo-hoz
 
 `git config --global user.name "Your Name"`
 
 #Import the project into Eclipse 
+![Project import](https://github.com/kholman-bosch/UniDeb2017-1/blob/master/UniDebAutomatedCar/img/ProjectImport.png)
