@@ -3,7 +3,7 @@
 
 Töltsünk le egy fejlesztő környezetet, mi az [Eclipse](https://eclipse.org/downloads/packages/eclipse-ide-java-developers/neon2)-t ajánljuk:
 
-Állítsuk be a gyorsbillentyűket, hogy kényelmesebb legyen kódolni!
+Állítsuk be a gyorsbillentyűket, ezek bizonyos parancsokhoz vannak kötve!
 
 Ctrl + Alt + B; Ctrl + Alt + G…
 
