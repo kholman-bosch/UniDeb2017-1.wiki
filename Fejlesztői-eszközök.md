@@ -34,6 +34,11 @@ Távoli repo csatolása
 
 `git remote add unideb https://github.com/kholman-bosch/UniDeb2017-1`
 
+Húzzuk le a távoli repo-t:
+
+`git pull unideb master`
+
+
 User ID elmentése a repo-hoz
 
 `git config --global user.name "Your Name"`
