@@ -7,6 +7,8 @@ Töltsünk le egy fejlesztő környezetet, mi az [Eclipse](https://eclipse.org/d
 
 Ctrl + Alt + B; Ctrl + Alt + G…
 
+![Eclipse Workspace Preferences](https://github.com/kholman-bosch/UniDeb2017-1/blob/master/UniDebAutomatedCar/img/Preferences.png)
+
 #GitHub hozzáférés
 A repo itt található: https://github.com/kholman-bosch/UniDeb2017-1
 
