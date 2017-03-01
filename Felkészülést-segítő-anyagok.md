@@ -1,6 +1,6 @@
 ## Online anyagok
 
-Alább néhány, az interneten az ismert kulcsszavak alapján könnyen (legalábbis közepesen nehezen) elérhető link, amiket felhasználtam pl. az előadásokra való felkészülésre, így alkalmasnak tartom őket arra, hogy segítsenek benneteket a Zh-ra készülésben. Természetesen angol nyelven. ;) 
+Amennyiben az előadások felkeltették az érdeklődéseteket, az alábbi linkeken találtok kapcsolódó anyagot egy-egy témához:
 
 - CleanCode(intro): http://www.itiseezee.com/?p=64
 - Names: http://www.itiseezee.com/?p=83
