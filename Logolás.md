@@ -1,4 +1,4 @@
-Módfelett udvariatlan, káros és így kerülendő hibakeresési céllal a standard kimenetre (`System.out.println`) írni. Ettől még sokan megteszik mondván addig nincs baj, míg nem kerül pusholásra a közös repóba. Csakhogy a kódolás hevében könnyen ott felejthet az ember egy-két ilyet, így célszerű eleve bele sem tenni!
+A (`System.out.println`) használata hibakeresési célra nem javasolt. Érdemes helyette loggert használni, ehhez az alábbiakban találtok leírást.
 
 Szerencsére több logger is létezik, amik nem csak a `System.out.println` nem rendeltetés szerű használatát tudják megakadályozni, de bónuszként még egy halom hasznos és kényelmes funkcióval is rendelkeznek. A projektben az [Apache log4j 2.8](https://logging.apache.org/log4j/2.x/)-as verziója került bevezetésre.
 
