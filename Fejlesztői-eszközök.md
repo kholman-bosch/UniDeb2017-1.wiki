@@ -41,6 +41,7 @@ Húzzuk le a távoli repo-t:
 `git pull unideb master`
 
 A lehúzott repo a fájlrendszeren:
+
 ![Git repo on filesystem](https://github.com/kholman-bosch/UniDeb2017-1/blob/master/UniDebAutomatedCar/img/LocalRepo.png)
 
 User ID elmentése a repo-hoz
