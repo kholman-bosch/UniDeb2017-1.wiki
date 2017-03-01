@@ -40,13 +40,14 @@ Húzzuk le a távoli repo-t:
 
 `git pull unideb master`
 
+A lehúzott repo a fájlrendszeren:
 ![Git repo on filesystem](https://github.com/kholman-bosch/UniDeb2017-1/blob/master/UniDebAutomatedCar/img/LocalRepo.png)
 
 User ID elmentése a repo-hoz
 
 `git config --global user.name "Your Name"`
 
-#Import the project into Eclipse 
+#Importáljuk Eclipse-be a projektet
 ![Project import](https://github.com/kholman-bosch/UniDeb2017-1/blob/master/UniDebAutomatedCar/img/ProjectImport.png)
 
 #Verzió követés Eclipse-ből
