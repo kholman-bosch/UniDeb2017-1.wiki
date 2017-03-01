@@ -16,7 +16,7 @@ Regisztráljunk az email címünkkel!
 
 Küldjünk egy "committer" kérést az alábbiaknak megfelelően:
 
-`To: krisztian.holman@hu.bosch.com`
+`To: ...@hu.bosch.com`
 
 `Subject: [UniDeb] Committer`
 
