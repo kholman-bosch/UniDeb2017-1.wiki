@@ -1,5 +1,4 @@
 ||dátum|téma|
-|--:|:-:|:-:|
 | 1. hét|2017. 02. 23.|Tantárgy célja, áttekintő előadás. Feladatkiadás|
 | 2. hét|2017. 03. 02.|Napi munkafolyamatok, Verziókövetés, Környezet|
 | 3. hét|2017. 03. 09.|Fejlesztési életciklusok, Agile fogalmak|
